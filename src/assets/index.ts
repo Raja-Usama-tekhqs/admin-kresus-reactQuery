@@ -31,7 +31,7 @@ import filterDownArrow from "./allAssets/filterDownArrow.svg";
 import filterDateCalendar from "./allAssets/filterDateCalendar.svg";
 import arrowRight from "./allAssets/arrowRight.svg";
 import eyeIcon from "./allAssets/eyeIcon.svg";
-import copy from "./allAssets/Copy.svg";
+import copy from "./allAssets/copy.svg";
 import simpleEnvelope from "./allAssets/simpleEnvelope.svg";
 
 const kresusAssets = {
